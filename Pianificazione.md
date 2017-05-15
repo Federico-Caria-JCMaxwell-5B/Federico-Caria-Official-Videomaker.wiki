@@ -6,3 +6,7 @@
 <ul> <li> Pagina Login(30H)</li></ul>
 <ul> <li> Creazione database per commenti(20H)</li></ul>
 <ul> <li> Creazione form commento(...)</li></ul>
+
+[PID](https://github.com/Federico-Caria-JCMaxwell-5B/Federico-Caria-Official-Videomaker/blob/master/Documenti%20di%20Pianificazione/PID.pdf)
+
+[MATRICE DELLE RESPONSABILITA'](https://github.com/Federico-Caria-JCMaxwell-5B/Federico-Caria-Official-Videomaker/blob/master/Documenti%20di%20Pianificazione/Matrice%20delle%20responsabilit%C3%A0.pdf)
