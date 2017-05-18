@@ -19,9 +19,9 @@
 
 * [PERT2](https://github.com/Federico-Caria-JCMaxwell-5B/Federico-Caria-Official-Videomaker/blob/master/Documenti%20di%20Pianificazione/pert2.PNG)
 
-*[PERT3](https://github.com/Federico-Caria-JCMaxwell-5B/Federico-Caria-Official-Videomaker/blob/master/Documenti%20di%20Pianificazione/pert3.PNG)
+* [PERT3](https://github.com/Federico-Caria-JCMaxwell-5B/Federico-Caria-Official-Videomaker/blob/master/Documenti%20di%20Pianificazione/pert3.PNG)
 
-*[PERT4](https://github.com/Federico-Caria-JCMaxwell-5B/Federico-Caria-Official-Videomaker/blob/master/Documenti%20di%20Pianificazione/pert4.PNG)
+* [PERT4](https://github.com/Federico-Caria-JCMaxwell-5B/Federico-Caria-Official-Videomaker/blob/master/Documenti%20di%20Pianificazione/pert4.PNG)
 
 * [RBS](https://github.com/Federico-Caria-JCMaxwell-5B/Federico-Caria-Official-Videomaker/blob/master/Documenti%20di%20Pianificazione/rbs.PNG)
 
